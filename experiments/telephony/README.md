@@ -2,7 +2,7 @@
 
 A fixed detector may assign a different score to the same person after resampling. How often does that cause a genuine utterance to be flagged as fake, or a spoof to be accepted as real? Do the errors change when we move only the decision threshold, or when we also adapt the classifier?
 
-[Read the pilot findings](pilot/README.md) · [Inspect the protocol](generate_protocols.py) · [Check the metrics](evaluate_robustness.py)
+[Read the pilot findings](pilot/README.md) · [Open the analysis notebook](Missed-deepfakes-lab.ipynb) · [Inspect the protocol](generate_protocols.py) · [Check the metrics](evaluate_robustness.py)
 
 This is a fork-specific extension of [NII AntiDeepfake](https://github.com/nii-yamagishilab/AntiDeepfake). It uses NII's [MMS-300M checkpoint](https://huggingface.co/nii-yamagishilab/mms-300m-anti-deepfake/tree/7928e119e09f616b2ce698892e00ca22dbaa40bf) and the existing [W2V model](../../models/W2V.py). OpenAI Codex implemented the extension and executed the pilot. The encoder stays frozen throughout.
 

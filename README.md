@@ -4,6 +4,8 @@ This branch adds a paired experiment using NII's pretrained MMS-300M detector. I
 
 **[Read the pilot report](experiments/telephony/pilot/README.md)** · **[One-page PDF](experiments/telephony/pilot/AntiDeepfake-pilot.pdf)** · **[Reproduce the experiment](experiments/telephony/README.md)** · [Browse tests](tests)
 
+**[Investigate the four missed deepfakes](experiments/telephony/Missed-deepfakes-lab.ipynb)** in a Jupyter notebook. Part 1 includes the 27 fake clips’ scores and runs without audio, model weights or a GPU. Save a working copy outside the checkout before switching to the original pilot revision.
+
 The pilot uses 128 short In-the-Wild recordings, including 72 held-out test clips from 19 speakers. It compares recalibration with two classifier-head adaptations. OpenAI Codex implemented this extension and ran the pilot. NII developed the underlying detector. The original project documentation follows.
 
 ---

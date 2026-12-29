@@ -53,4 +53,4 @@ OpenAI Codex implemented and ran this pilot on CPU using NII's pretrained checkp
 python experiments/telephony/pilot/verify.py telephony-runs/pilot
 ```
 
-Only aggregate results are included here. [Model and dataset credits](../README.md#sources-and-scope)
+The [guided notebook](../Missed-deepfakes-lab.ipynb) includes per-clip scores for the 27 fakes and shows how to repeat the noise experiment. [Model and dataset credits](../README.md#sources-and-scope)
