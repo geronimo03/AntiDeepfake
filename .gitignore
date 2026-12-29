@@ -23,7 +23,12 @@ parts/
 sdist/
 var/
 wheels/
-experiments/
+/experiments/*
+!/experiments/telephony/
+/.venv-telephony/
+/telephony-runs/
+/telephony-assets/
+*.safetensors
 share/python-wheels/
 *.egg-info/
 .installed.cfg
