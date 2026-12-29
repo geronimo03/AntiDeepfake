@@ -2,7 +2,7 @@
 
 This branch adds a paired experiment using NII's pretrained MMS-300M detector. It measures how often the same genuine and synthetic clips cross a fixed decision threshold after bandwidth reduction, G.711 conversion or added noise.
 
-**[Read the pilot report](experiments/telephony/pilot/README.md)** · **[Reproduce the experiment](experiments/telephony/README.md)** · [Browse tests](tests)
+**[Read the pilot report](experiments/telephony/pilot/README.md)** · **[One-page PDF](experiments/telephony/pilot/AntiDeepfake-pilot.pdf)** · **[Reproduce the experiment](experiments/telephony/README.md)** · [Browse tests](tests)
 
 The pilot uses 128 short In-the-Wild recordings, including 72 held-out test clips from 19 speakers. It compares recalibration with two classifier-head adaptations. OpenAI Codex implemented this extension and ran the pilot. NII developed the underlying detector. The original project documentation follows.
 

@@ -2,7 +2,7 @@
 
 **The same four fake clips from four speakers passed the detector at 10 dB SNR with and without 8 kHz resampling.** The frozen detector caught all 27 fakes in the original excerpts, after resampling alone and after either G.711 conversion. In this pilot, adding white noise caused the observed misses. A larger sample and more noise types are needed to assess how often that pattern recurs.
 
-[Reproduce the pilot](../README.md) · [Run configuration](run.json) · [Thresholds](thresholds.json) · [System comparisons](results/systems.csv)
+[One-page PDF](AntiDeepfake-pilot.pdf) · [Reproduce the pilot](../README.md) · [Run configuration](run.json) · [Thresholds](thresholds.json) · [System comparisons](results/systems.csv)
 
 ## Frozen MMS-300M detector
 
