@@ -1,0 +1,47 @@
+{
+  "batch_size": 8,
+  "bootstrap": 2000,
+  "checkpoint_sha256": "9bd5d9785bf72f91dfca8508651354946c4b307921cb358505e1b94035102224",
+  "conditions": [
+    "clean",
+    "band8",
+    "mulaw",
+    "alaw",
+    "band8_snr20",
+    "band8_snr10",
+    "snr20",
+    "snr10"
+  ],
+  "dataset": "In-the-Wild",
+  "device": "cpu",
+  "limit": 128,
+  "max_seconds": 2.0,
+  "protocol_sha256": "b44c7bb3b7089fd7a3673ff21850904060351c2e15d4499bd2c82668eefedddb",
+  "python": "3.10.22",
+  "seed": 1234,
+  "splits": {
+    "test": {
+      "fake": 27,
+      "real": 45,
+      "speakers": 19
+    },
+    "train": {
+      "fake": 5,
+      "real": 9,
+      "speakers": 6
+    },
+    "valid": {
+      "fake": 11,
+      "real": 31,
+      "speakers": 8
+    }
+  },
+  "threads": 2,
+  "versions": {
+    "numpy": "1.26.4",
+    "safetensors": "0.5.3",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1",
+    "torch": "2.6.0+cpu"
+  }
+}
